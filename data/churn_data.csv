@@ -1,0 +1,6 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,Contract,MonthlyCharges,TotalCharges,Churn
+0001-A,Female,0,Yes,No,1,No,DSL,Month-to-month,29.85,29.85,Yes
+0002-B,Male,1,No,No,34,Yes,Fiber optic,One year,56.95,1889.5,No
+0003-C,Male,0,No,Yes,2,Yes,DSL,Month-to-month,53.85,108.15,Yes
+0004-D,Female,0,Yes,No,45,Yes,Fiber optic,Two year,42.3,1840.75,No
+0005-E,Female,1,No,No,8,Yes,DSL,Month-to-month,70.7,560.8,Yes
